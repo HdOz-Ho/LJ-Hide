@@ -1,0 +1,5 @@
+publish/
+publish-x86/
+publish-standalone/
+DL_Counter/bin/
+DL_Counter/obj/
